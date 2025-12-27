@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 40px;
+  background: #f5f6fa;
+}
+
+/* AUTH */
+#auth {
+  width: 350px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#auth h2 {
+  text-align: center;
+}
+
+#auth input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#auth button {
+  width: 100%;
+  padding: 10px;
+}
+
+#auth a {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+}
+
+#msg {
+  text-align: center;
+  color: red;
+}
+
+/* TOP BAR */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* MAIN APP */
+.container {
+  display: flex;
+  gap: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.left {
+  width: 30%;
+  background: #eef3ff;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.right {
+  width: 70%;
+}
+
+.add-row {
+  display: flex;
+  gap: 10px;
+}
+
+.add-row input {
+  flex: 1;
+  padding: 8px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: #f2f4f7;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+li button {
+  margin-left: 5px;
+}

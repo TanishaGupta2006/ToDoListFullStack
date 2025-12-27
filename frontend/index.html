@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUTH SECTION -->
+<div id="auth">
+  <h2 id="authTitle">Login</h2>
+
+  <input id="name" placeholder="Name" style="display:none">
+  <input id="email" placeholder="Email" style="display:none">
+  <input id="username" placeholder="Username">
+  <input id="password" type="password" placeholder="Password">
+
+  <button onclick="submitAuth()">Submit</button>
+  <p id="msg"></p>
+
+  <a href="#" onclick="toggleAuth()" id="toggleLink">Switch to Signup</a>
+</div>
+
+<!-- APP SECTION -->
+<div id="app" style="display:none">
+
+  <div class="topbar">
+    <span id="hello"></span>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="container">
+
+    <div class="left">
+      <h3>Calendar</h3>
+      <input type="date" id="date">
+    </div>
+
+    <div class="right">
+      <h3>Todo List</h3>
+
+      <div class="add-row">
+        <input id="task" placeholder="Enter task">
+        <button onclick="addTodo()">Add</button>
+      </div>
+
+      <ul id="list"></ul>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
